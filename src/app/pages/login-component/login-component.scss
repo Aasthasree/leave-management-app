@@ -1,0 +1,38 @@
+/* Full height gradient background */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Login card styling */
+.login-card {
+  background: #fff;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.login-card .icon {
+  font-size: 50px;
+  background: #6a11cb;
+  color: white;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.login-card button {
+  background: #6a11cb;
+  border: none;
+}
+
+.login-card button:hover {
+  background: #5a0fbf;
+}
+
+.login-card a {
+  text-decoration: none;
+  color: #6a11cb;
+}
